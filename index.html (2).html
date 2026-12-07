@@ -1,0 +1,1105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muncherry | Club Pristine Cafe &amp; Kitchen — Embassy Pristine, Bellandur</title>
+  <meta name="description" content="Muncherry Pristine (a unit by Swad Ghar Ka) at Club Pristine, Embassy Pristine, Bellandur, Bengaluru. Open daily 9:30 AM – 9:00 PM." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fraunces:opsz,wght@9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- TOP ESPRESSO MARQUEE -->
+  <div class="marquee-bar" role="region" aria-label="Cafe Hours & Highlights">
+    <div class="marquee-track">
+      <span><span class="dot"></span> CLUB PRISTINE POOLSIDE • EMBASSY PRISTINE, BELLANDUR</span>
+      <span><span class="dot"></span> OPEN DAILY: 9:30 AM – 9:00 PM (LAST ORDER 8:45 PM)</span>
+      <span><span class="dot"></span> A UNIT BY SWAD GHAR KA • FRESH HOME-STYLE COMFORT</span>
+      <span><span class="dot"></span> WEEKEND SPECIALS: CHOLE BHATURE, PANI PURI &amp; MASALA POORI</span>
+      <span><span class="dot"></span> TOWER DELIVERY, TAKEAWAY &amp; CLUBHOUSE CATERING</span>
+      <span><span class="dot"></span> CLUB PRISTINE POOLSIDE • EMBASSY PRISTINE, BELLANDUR</span>
+      <span><span class="dot"></span> OPEN DAILY: 9:30 AM – 9:00 PM (LAST ORDER 8:45 PM)</span>
+      <span><span class="dot"></span> A UNIT BY SWAD GHAR KA • FRESH HOME-STYLE COMFORT</span>
+      <span><span class="dot"></span> WEEKEND SPECIALS: CHOLE BHATURE, PANI PURI &amp; MASALA POORI</span>
+      <span><span class="dot"></span> TOWER DELIVERY, TAKEAWAY &amp; CLUBHOUSE CATERING</span>
+    </div>
+  </div>
+
+  <!-- STICKY GOLDEN-AMBER HEADER -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-lockup" aria-label="Muncherry Home">
+        <span class="neon-badge">MUNCHERRY</span>
+        <span class="brand-sub">
+          <strong>Club Pristine Cafe</strong>
+          <span>A unit by Swad Ghar Ka</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#cravings">Cravings</a>
+        <a href="#walkthrough">Inside Cafe</a>
+        <a href="#menu">Full Menu (10)</a>
+        <a href="#reviews">Residents</a>
+        <a href="#order-section">Order &amp; Catering</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="tray-btn" id="openTrayBtn" aria-label="Open Order Tray">
+          <span>Tray</span>
+          <span class="tray-count" id="headerTrayCount">0</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileMenuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <a href="#cravings" onclick="closeMobileMenu()">Signature Cravings</a>
+      <a href="#walkthrough" onclick="closeMobileMenu()">Inside Muncherry</a>
+      <a href="#menu" onclick="closeMobileMenu()">Full 10-Junction Menu</a>
+      <a href="#reviews" onclick="closeMobileMenu()">Resident Reviews</a>
+      <a href="#order-section" onclick="closeMobileMenu()">Resident Order &amp; Catering</a>
+    </div>
+  </header>
+
+  <!-- SUNSET HERO SECTION -->
+  <section id="top" class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="hero-pill">
+          <span class="live-dot"></span>
+          <span>Embassy Pristine • Bellandur, Bengaluru 560102</span>
+        </div>
+
+        <h1 class="hero-title">
+          Poolside Comfort,<br />
+          <span class="highlight">Freshly Cooked</span><br />
+          Right Downstairs.
+        </h1>
+
+        <p class="hero-desc">
+          From frothy filter coffee by the Club Pristine pool deck to sizzling tandoori platters, weekend street-food chaats, and wholesome North Indian &amp; Chinese family dinners—crafted fresh daily by <strong>Swad Ghar Ka</strong>.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#menu" class="btn-primary">Explore All 10 Junctions ↓</a>
+          <a href="#walkthrough" class="btn-secondary">Tour Club Pristine Cafe</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-pill">
+            <strong>9:30 AM – 9:00 PM</strong>
+            <span>Open All 7 Days (Last Order 8:45 PM)</span>
+          </div>
+          <div class="stat-pill">
+            <strong>59 Fresh Dishes</strong>
+            <span>Pure Veg, Egg &amp; Non-Veg Kitchens</span>
+          </div>
+          <div class="stat-pill">
+            <strong>Tower Delivery</strong>
+            <span>Fast Dispatch Across Embassy Pristine</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CUSTOM VECTOR ARCHITECTURAL HERO CARD -->
+      <div class="hero-art-card">
+        <div class="floating-tag tag-left">☕ "But First, Coffee!"</div>
+        <div class="floating-tag tag-right">🏊 Poolside Deck • Bellandur</div>
+
+        <svg class="cafe-svg" viewBox="0 0 640 460" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of Muncherry Cafe at Club Pristine Poolside">
+          <defs>
+            <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#38BDF8" />
+              <stop offset="55%" stop-color="#FDE68A" />
+              <stop offset="100%" stop-color="#FB923C" />
+            </linearGradient>
+            <linearGradient id="poolGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#0284C7" />
+              <stop offset="50%" stop-color="#06B6D4" />
+              <stop offset="100%" stop-color="#0EA5E9" />
+            </linearGradient>
+          </defs>
+
+          <!-- Backdrop -->
+          <rect width="640" height="460" rx="18" fill="url(#skyGrad)" />
+          <circle cx="535" cy="78" r="38" fill="#FEF08A" opacity="0.9" />
+
+          <!-- Bellandur Lake Greenery -->
+          <path d="M0 245 Q95 190 190 235 Q285 180 390 230 Q510 185 640 225 L640 315 L0 315 Z" fill="#15803D" />
+          <path d="M0 265 Q120 220 250 260 Q410 215 640 255 L640 320 L0 320 Z" fill="#166534" />
+
+          <!-- Cafe Building Structure -->
+          <rect x="65" y="105" width="510" height="205" rx="16" fill="#29201B" stroke="#1C1917" stroke-width="5" />
+          <rect x="85" y="122" width="185" height="172" rx="10" fill="#FACC15" stroke="#1C1917" stroke-width="4" />
+
+          <!-- "But First, Coffee!" Yellow Wall -->
+          <text x="177" y="162" text-anchor="middle" fill="#1C1917" font-family="Caveat, cursive" font-size="28" font-weight="700">But First,</text>
+          <text x="177" y="192" text-anchor="middle" fill="#EA580C" font-family="Fraunces, serif" font-size="28" font-weight="900">COFFEE!</text>
+          <rect x="137" y="212" width="80" height="52" rx="10" fill="#FFFBEB" stroke="#1C1917" stroke-width="3.5" />
+          <path d="M217 224 H230 A10 10 0 0 1 230 248 H217" stroke="#1C1917" stroke-width="4" fill="none" />
+          <path d="M162 203 Q157 193 165 186" stroke="#EA580C" stroke-width="3" stroke-linecap="round" />
+          <path d="M182 203 Q177 193 185 186" stroke="#EA580C" stroke-width="3" stroke-linecap="round" />
+
+          <!-- Kitchen Pass & Glowing Cobalt Neon Sign -->
+          <rect x="290" y="122" width="265" height="172" rx="10" fill="#1E1B18" stroke="#F59E0B" stroke-width="3" />
+          <rect x="318" y="138" width="210" height="44" rx="10" fill="#0F172A" stroke="#38BDF8" stroke-width="3" />
+          <text x="423" y="167" text-anchor="middle" fill="#60A5FA" font-family="Plus Jakarta Sans, sans-serif" font-size="22" font-weight="800" letter-spacing="3">MUNCHERRY</text>
+
+          <!-- Counter Window & Warm Pendant Lamps -->
+          <rect x="312" y="196" width="222" height="58" rx="8" fill="#FEF3C7" stroke="#1C1917" stroke-width="3" />
+          <polygon points="355,196 340,214 370,214" fill="#EA580C" />
+          <polygon points="423,196 408,214 438,214" fill="#F59E0B" />
+          <polygon points="490,196 475,214 505,214" fill="#EA580C" />
+          <!-- Counter Base -->
+          <rect x="305" y="254" width="236" height="40" rx="6" fill="#EA580C" stroke="#1C1917" stroke-width="3.5" />
+
+          <!-- Green Turf & Pool Deck -->
+          <rect x="0" y="308" width="640" height="48" fill="#22C55E" stroke="#1C1917" stroke-width="3" />
+          <rect x="0" y="352" width="640" height="36" fill="#FDE68A" stroke="#1C1917" stroke-width="3" />
+
+          <!-- Poolside Umbrella & Table -->
+          <line x1="145" y1="265" x2="145" y2="365" stroke="#1C1917" stroke-width="5" />
+          <path d="M75 272 Q145 215 215 272 Z" fill="#E11D48" stroke="#1C1917" stroke-width="3.5" />
+          <ellipse cx="145" cy="342" rx="44" ry="12" fill="#FFFBEB" stroke="#1C1917" stroke-width="3" />
+
+          <!-- Swimming Pool -->
+          <rect x="0" y="388" width="640" height="72" fill="url(#poolGrad)" />
+          <path d="M35 412 Q75 404 115 412 T195 412" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round" fill="none" />
+          <path d="M290 426 Q335 418 380 426 T470 426" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round" fill="none" />
+          <path d="M495 408 Q535 400 575 408" stroke="#BAE6FD" stroke-width="3" stroke-linecap="round" fill="none" />
+        </svg>
+
+        <div class="hero-card-footer">
+          <div>
+            <strong>Club Pristine Ground Floor, Poolside Deck</strong>
+            <span>Dine-in under the umbrellas or order straight to your tower</span>
+          </div>
+          <a href="#menu" class="mini-pill-btn">Order Now →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROASTED COCOA SIGNATURE CRAVINGS STRIP -->
+  <section id="cravings" class="cravings-section">
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow-pill amber">Resident Favorites • Quick Add</span>
+          <h2 class="section-title light">A Taste of Every Corner</h2>
+        </div>
+        <p class="section-sub light">Tap any signature crowd-pleaser to drop it straight into your tray, or scroll sideways across our kitchen highlights.</p>
+      </div>
+
+      <div class="cravings-track">
+        <article class="craving-card c-amber">
+          <div class="craving-top">
+            <span class="craving-emoji">☕</span>
+            <span class="badge-veg">PURE VEG</span>
+          </div>
+          <h3>Filter Coffee &amp; Bun Maska</h3>
+          <p>Authentic South Indian brass-filter decoction paired with soft buttered pav.</p>
+          <div class="craving-bottom">
+            <span class="price-tag">₹60 / ₹75</span>
+            <button type="button" class="quick-add-btn" onclick="quickAddByName('Filter Coffee')">+ Add Coffee</button>
+          </div>
+        </article>
+
+        <article class="craving-card c-orange">
+          <div class="craving-top">
+            <span class="craving-emoji">🫓</span>
+            <span class="badge-wknd">WEEKEND SPECIAL</span>
+          </div>
+          <h3>Punjabi Chole Bhature</h3>
+          <p>Fluffy golden bhature served with slow-simmered spiced chickpeas &amp; pickled onions.</p>
+          <div class="craving-bottom">
+            <span class="price-tag">₹160</span>
+            <button type="button" class="quick-add-btn" onclick="quickAddByName('Chole Bhature')">+ Add Dish</button>
+          </div>
+        </article>
+
+        <article class="craving-card c-rose">
+          <div class="craving-top">
+            <span class="craving-emoji">🔥</span>
+            <span class="badge-nonveg">NON-VEG</span>
+          </div>
+          <h3>Chicken Tikka &amp; Malai Kebab</h3>
+          <p>Char-grilled clay-oven chicken marinated in yogurt, cream, and roasted spices.</p>
+          <div class="craving-bottom">
+            <span class="price-tag">₹260</span>
+            <button type="button" class="quick-add-btn" onclick="quickAddByName('Chicken Tikka')">+ Add Dish</button>
+          </div>
+        </article>
+
+        <article class="craving-card c-teal">
+          <div class="craving-top">
+            <span class="craving-emoji">🥟</span>
+            <span class="badge-veg">PURE VEG</span>
+          </div>
+          <h3>Steamed &amp; Pan-Fried Momos</h3>
+          <p>Juicy vegetable or chicken dumplings tossed with fiery red Schezwan chutney.</p>
+          <div class="craving-bottom">
+            <span class="price-tag">₹130</span>
+            <button type="button" class="quick-add-btn" onclick="quickAddByName('Veg Steamed Momos (6 Pcs)')">+ Add Dish</button>
+          </div>
+        </article>
+
+        <article class="craving-card c-emerald">
+          <div class="craving-top">
+            <span class="craving-emoji">🍛</span>
+            <span class="badge-veg">SWAD GHAR KA</span>
+          </div>
+          <h3>Paneer Butter Masala &amp; Naan</h3>
+          <p>Velvety tomato-cashew gravy with soft cottage cheese cubes and garlic naan.</p>
+          <div class="craving-bottom">
+            <span class="price-tag">₹240</span>
+            <button type="button" class="quick-add-btn" onclick="quickAddByName('Paneer Butter Masala')">+ Add Dish</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- POOLSIDE TEAL WALKTHROUGH & INTERACTIVE PHOTO TOUR -->
+  <section id="walkthrough" class="walkthrough-section">
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow-pill gold">Club Pristine Walkthrough</span>
+          <h2 class="section-title light">Inside Muncherry @ Club Pristine</h2>
+        </div>
+        <div class="tour-mode-switch" role="tablist" aria-label="Walkthrough View Mode">
+          <button type="button" class="mode-tab active" id="tabPhotoTour" onclick="switchTourMode('photo')">📸 4-Scene Photo Tour</button>
+          <button type="button" class="mode-tab" id="tabVideoTour" onclick="switchTourMode('video')">▶ Video Walkthrough (1:21)</button>
+        </div>
+      </div>
+
+      <div class="walkthrough-grid">
+        <!-- Interactive Stage -->
+        <div class="tour-stage">
+          <!-- Mode A: 4-Scene Illustrated Photo Tour -->
+          <div id="photoTourPane" class="photo-tour-pane">
+            <div class="scene-canvas" id="sceneCanvas"></div>
+            <div class="scene-controls">
+              <button type="button" class="scene-btn active" data-scene="0" onclick="selectScene(0)">1. Neon Kitchen Pass</button>
+              <button type="button" class="scene-btn" data-scene="1" onclick="selectScene(1)">2. Yellow Coffee Wall</button>
+              <button type="button" class="scene-btn" data-scene="2" onclick="selectScene(2)">3. Poolside &amp; Lake View</button>
+              <button type="button" class="scene-btn" data-scene="3" onclick="selectScene(3)">4. Night Deck Glow</button>
+            </div>
+          </div>
+
+          <!-- Mode B: Safe Click-to-Load YouTube Player -->
+          <div id="videoTourPane" class="video-tour-pane hidden">
+            <div id="ytFacade" class="yt-facade">
+              <div class="yt-facade-inner">
+                <span class="yt-badge">Official Walkthrough • 1:21</span>
+                <h3>Muncherry Embassy Pristine</h3>
+                <p>Click below to load the YouTube player, or open directly on YouTube in a new tab.</p>
+                <div class="yt-btn-group">
+                  <button type="button" class="btn-primary" onclick="loadYouTubeEmbed()">▶ Play Embedded Video</button>
+                  <a href="https://www.youtube.com/watch?v=5_YCYsFcgDs" target="_blank" rel="noopener noreferrer" class="btn-secondary">Open on YouTube ↗</a>
+                </div>
+              </div>
+            </div>
+            <div id="ytFrameWrap" class="yt-frame-wrap hidden"></div>
+          </div>
+        </div>
+
+        <!-- 4 Highlight Cards -->
+        <div class="space-cards-grid">
+          <div class="space-card sc-1" onclick="switchTourMode('photo'); selectScene(0)">
+            <span class="sc-num">01</span>
+            <h3>The Cobalt Neon Kitchen Pass</h3>
+            <p>Glowing electric-blue <strong>MUNCHERRY</strong> signage over our open service counter where fresh plates come straight off the stove.</p>
+          </div>
+          <div class="space-card sc-2" onclick="switchTourMode('photo'); selectScene(1)">
+            <span class="sc-num">02</span>
+            <h3>"But First, Coffee!" Yellow Wall</h3>
+            <p>Our signature butter-yellow accent wall built for morning filter coffee runs, post-swim smoothies, and casual catch-ups.</p>
+          </div>
+          <div class="space-card sc-3" onclick="switchTourMode('photo'); selectScene(2)">
+            <span class="sc-num">03</span>
+            <h3>Poolside &amp; Lakefront Greenery</h3>
+            <p>Step out onto the Club Pristine turf and shaded umbrella tables overlooking the pool and Bellandur greenery.</p>
+          </div>
+          <div class="space-card sc-4" onclick="switchTourMode('photo'); selectScene(3)">
+            <span class="sc-num">04</span>
+            <h3>Nighttime Pool Deck Glow</h3>
+            <p>Warm pendant lamps and poolside reflections make evening snack sessions and family dinners relaxed and inviting.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FULL 10-JUNCTION INTERACTIVE MENU -->
+  <section id="menu" class="menu-section">
+    <div class="container">
+      <div class="menu-header-banner">
+        <div>
+          <span class="eyebrow-pill espresso">All 10 Culinary Junctions</span>
+          <h2 class="section-title dark">The Complete Muncherry Menu</h2>
+          <p class="section-sub dark">Freshly prepared to order • Prices in INR (₹) • Tap <strong>+ Add</strong> to build your tower or poolside order.</p>
+        </div>
+
+        <div class="menu-search-box">
+          <label for="menuSearch" class="sr-only">Search dishes</label>
+          <input type="search" id="menuSearch" placeholder="Search dishes (e.g., Paneer, Filter Coffee, Biryani, Momos)..." oninput="renderMenu()" />
+        </div>
+      </div>
+
+      <!-- Dietary & Special Filter Pills -->
+      <div class="filter-bar" role="group" aria-label="Dietary Filters">
+        <button type="button" class="filter-chip active" data-filter="all" onclick="setDietFilter('all', this)">🍽️ All 59 Dishes</button>
+        <button type="button" class="filter-chip" data-filter="veg" onclick="setDietFilter('veg', this)">🟢 Pure Veg</button>
+        <button type="button" class="filter-chip" data-filter="nonveg" onclick="setDietFilter('nonveg', this)">🔴 Egg &amp; Non-Veg</button>
+        <button type="button" class="filter-chip" data-filter="weekend" onclick="setDietFilter('weekend', this)">⭐ Weekend Specials</button>
+      </div>
+
+      <!-- 10 Junction Jump Tabs -->
+      <div class="junction-tabs" id="junctionTabs" role="tablist" aria-label="Menu Categories"></div>
+
+      <!-- Menu Cards Container -->
+      <div id="menuContainer" class="menu-junctions-wrap"></div>
+    </div>
+  </section>
+
+  <!-- BERRY-PLUM RESIDENT REVIEWS & WHY MUNCHERRY -->
+  <section id="reviews" class="reviews-section">
+    <div class="container">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow-pill gold">Embassy Pristine Community</span>
+          <h2 class="section-title light">Loved Across Every Tower</h2>
+        </div>
+        <p class="section-sub light">Your neighborhood kitchen inside Club Pristine—no traffic, no delivery app markups, just hot food from downstairs.</p>
+      </div>
+
+      <div class="pillars-row">
+        <div class="pillar-card p-gold">
+          <span class="pillar-icon">🏠</span>
+          <h3>Swad Ghar Ka Homestyle</h3>
+          <p>Balanced spices, fresh paneer, and real home-kitchen care—gentle enough for daily family meals.</p>
+        </div>
+        <div class="pillar-card p-orange">
+          <span class="pillar-icon">⚡</span>
+          <h3>Zero-Commute Convenience</h3>
+          <p>Whether you're stepping out of the gym, wrapping up a swim, or ordering to your flat, food arrives piping hot.</p>
+        </div>
+        <div class="pillar-card p-teal">
+          <span class="pillar-icon">🎉</span>
+          <h3>Birthday &amp; Clubhouse Catering</h3>
+          <p>Hosting a poolside gathering or kids' birthday at Club Pristine? We customize chaat counters, platters &amp; full buffets.</p>
+        </div>
+      </div>
+
+      <div class="testimonials-grid">
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Having Muncherry right beside the Club Pristine pool is a blessing. Their evening Masala Chai, Samosa Chaat, and weekend Chole Bhature taste just like home."</p>
+          <footer><strong>Ananya &amp; Karthik</strong> • Tower 4 Residents</footer>
+        </blockquote>
+
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"Post-swim cold coffee and chicken tikka rolls are our kids' absolute favorite. Fast service and super clean kitchen."</p>
+          <footer><strong>Rohit Menon</strong> • Tower 7 Resident</footer>
+        </blockquote>
+
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>"We ordered catering from Muncherry for our daughter's birthday party at the clubhouse—the Paneer Tikka, Hakka Noodles, and Gulab Jamun were a huge hit!"</p>
+          <footer><strong>Meera Krishnan</strong> • Tower 2 Resident</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOREST-EMERALD RESIDENT ORDER & CATERING FORM -->
+  <section id="order-section" class="order-section">
+    <div class="container order-grid">
+      <div class="order-info-panel">
+        <span class="eyebrow-pill amber">Direct Kitchen Desk</span>
+        <h2 class="section-title light">Place a Resident Order or Catering Inquiry</h2>
+        <p class="section-sub light">Select dishes from the menu above or send a custom party/catering request. You will get an instant order reference slip right here.</p>
+
+        <div class="info-boxes">
+          <div class="info-box">
+            <strong>📍 Location</strong>
+            <span>Muncherry Pristine, Club Pristine Ground Floor (Poolside), Embassy Pristine, Bellandur, Bengaluru 560102</span>
+          </div>
+          <div class="info-box">
+            <strong>⏰ Kitchen Hours</strong>
+            <span>Daily 9:30 AM – 9:00 PM • Last Order at 8:45 PM</span>
+          </div>
+          <div class="info-box">
+            <strong>🍱 Live Tray Summary</strong>
+            <span id="formTraySummary">No dishes selected yet — add items from the menu or describe your request below.</span>
+          </div>
+        </div>
+      </div>
+
+      <form class="order-form-card" id="residentOrderForm" onsubmit="handleOrderSubmit(event)">
+        <h3>Resident Order &amp; Catering Slip</h3>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="resName">Resident Name *</label>
+            <input type="text" id="resName" required placeholder="e.g., Aarav Gharat" />
+          </div>
+          <div class="field-group">
+            <label for="resPhone">Mobile / WhatsApp *</label>
+            <input type="tel" id="resPhone" required placeholder="e.g., 98765 43210" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="resTower">Tower / Block *</label>
+            <select id="resTower" required>
+              <option value="">Select Tower...</option>
+              <option value="Tower 1">Tower 1</option>
+              <option value="Tower 2">Tower 2</option>
+              <option value="Tower 3">Tower 3</option>
+              <option value="Tower 4">Tower 4</option>
+              <option value="Tower 5">Tower 5</option>
+              <option value="Tower 6">Tower 6</option>
+              <option value="Tower 7">Tower 7</option>
+              <option value="Tower 8">Tower 8</option>
+              <option value="Tower 9">Tower 9</option>
+              <option value="Club Pristine Poolside">Club Pristine Poolside Table</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="resFlat">Flat / Table No. *</label>
+            <input type="text" id="resFlat" required placeholder="e.g., 402 or Pool Table 3" />
+          </div>
+        </div>
+
+        <div class="form-row-2">
+          <div class="field-group">
+            <label for="orderType">Order Mode *</label>
+            <select id="orderType" required>
+              <option value="Tower Doorstep Delivery">Tower Doorstep Delivery</option>
+              <option value="Poolside Dine-In">Poolside Dine-In</option>
+              <option value="Counter Takeaway">Counter Takeaway</option>
+              <option value="Clubhouse / Party Catering">Clubhouse / Party Catering</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="preferredTime">Preferred Time</label>
+            <input type="text" id="preferredTime" placeholder="e.g., ASAP or 7:30 PM" />
+          </div>
+        </div>
+
+        <div class="field-group">
+          <label for="orderNotes">Selected Items &amp; Spice / Catering Instructions</label>
+          <textarea id="orderNotes" rows="3" placeholder="Items from your tray auto-fill here. Add spice preference or guest count for catering..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-order-btn">Confirm &amp; Generate Receipt Slip →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DEEP ESPRESSO FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <span class="neon-badge">MUNCHERRY</span>
+        <p class="footer-brand-desc">Muncherry Pristine (a unit by Swad Ghar Ka) — serving fresh all-day cafe favorites, street chaats, tandoor grills, and homestyle meals at Club Pristine, Embassy Pristine, Bellandur, Bengaluru 560102.</p>
+      </div>
+      <div>
+        <h4>Quick Navigation</h4>
+        <ul>
+          <li><a href="#top">Home &amp; Hours</a></li>
+          <li><a href="#cravings">Signature Cravings</a></li>
+          <li><a href="#walkthrough">Inside Club Pristine</a></li>
+          <li><a href="#menu">Full 10-Junction Menu</a></li>
+          <li><a href="#order-section">Resident Order &amp; Catering</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cafe Timings &amp; Info</h4>
+        <ul>
+          <li>Open Daily: 9:30 AM – 9:00 PM</li>
+          <li>Last Kitchen Order: 8:45 PM</li>
+          <li>Poolside Deck &amp; Tower Delivery</li>
+          <li><a href="https://www.youtube.com/watch?v=5_YCYsFcgDs" target="_blank" rel="noopener noreferrer">YouTube Cafe Walkthrough ↗</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Muncherry Pristine (A unit by Swad Ghar Ka) • Embassy Pristine, Bengaluru</span>
+      <span>Built for Club Pristine Residents</span>
+    </div>
+  </footer>
+
+  <!-- FLOATING MOBILE TRAY BAR -->
+  <div class="floating-tray-bar hidden" id="floatingTrayBar">
+    <div>
+      <strong id="floatCountText">0 items</strong>
+      <span id="floatTotalText">₹0</span>
+    </div>
+    <button type="button" onclick="openTrayDrawer()">View Order Tray →</button>
+  </div>
+
+  <!-- SLIDE-OVER ORDER TRAY DRAWER -->
+  <div class="drawer-backdrop hidden" id="trayBackdrop" onclick="closeTrayDrawer()"></div>
+  <aside class="tray-drawer" id="trayDrawer" aria-hidden="true" aria-label="Your Order Tray">
+    <div class="drawer-head">
+      <h3>Your Muncherry Tray</h3>
+      <button type="button" class="close-drawer-btn" onclick="closeTrayDrawer()" aria-label="Close Tray">✕</button>
+    </div>
+    <div class="drawer-body" id="drawerItemsList">
+      <p class="empty-tray-msg">Your tray is empty. Add items from any of the 10 menu junctions!</p>
+    </div>
+    <div class="drawer-foot">
+      <div class="drawer-total-row">
+        <span>Estimated Total</span>
+        <strong id="drawerTotalAmount">₹0</strong>
+      </div>
+      <button type="button" class="btn-primary full-w" onclick="proceedToCheckout()">Proceed to Resident Slip ↓</button>
+    </div>
+  </aside>
+
+  <!-- INSTANT RECEIPT CONFIRMATION MODAL -->
+  <div class="modal-backdrop hidden" id="receiptModal" role="dialog" aria-modal="true" aria-labelledby="receiptTitle">
+    <div class="receipt-card">
+      <div class="receipt-top">
+        <span class="receipt-check">✓</span>
+        <h3 id="receiptTitle">Order Slip Confirmed!</h3>
+        <p id="receiptRefId">Reference: MCH-2026-0000</p>
+      </div>
+      <div class="receipt-body" id="receiptDetails"></div>
+      <button type="button" class="btn-primary full-w" onclick="closeReceiptModal()">Done</button>
+    </div>
+  </div>
+
+  <script>
+    // Complete 10-Junction Menu Data (59 Items)
+    const MENU_DATA = [
+      {
+        id: "j1",
+        title: "Junction 1: Tea, Coffee & Coolers",
+        badge: "All-Day Sips",
+        color: "#F59E0B",
+        items: [
+          { name: "Filter Coffee", price: 60, type: "veg", desc: "Traditional South Indian brass-filter decoction with frothy hot milk." },
+          { name: "Adrak Elaichi Chai", price: 50, type: "veg", desc: "Freshly brewed Assam tea infused with crushed ginger and green cardamom." },
+          { name: "Hot Chocolate", price: 110, type: "veg", desc: "Rich velvety cocoa topped with steamed milk foam." },
+          { name: "Classic Cold Coffee", price: 120, type: "veg", desc: "Chilled blended espresso shake—a Club Pristine poolside favorite." },
+          { name: "Fresh Lime Soda (Sweet / Salt)", price: 70, type: "veg", desc: "Refreshing sparkling nimbu pani served ice-cold." },
+          { name: "Virgin Mint Mojito", price: 110, type: "veg", desc: "Crushed garden mint, zesty lime wedges, and chilled fizz." },
+          { name: "Watermelon / Seasonal Fresh Juice", price: 100, type: "veg", desc: "Cold-pressed seasonal fruit juice with zero added preservatives." }
+        ]
+      },
+      {
+        id: "j2",
+        title: "Junction 2: All-Day Breakfast & Toast",
+        badge: "Morning & Evening",
+        color: "#EA580C",
+        items: [
+          { name: "Bun Maska & Chai Combo", price: 95, type: "veg", desc: "Soft pillowy bun slathered with white butter alongside hot masala chai." },
+          { name: "Classic Poha", price: 90, type: "veg", desc: "Flattened rice tempered with mustard seeds, curry leaves, peanuts & sev." },
+          { name: "Aloo Paratha (2 Pcs) with Curd", price: 140, type: "veg", desc: "Whole-wheat stuffed potato flatbreads served with fresh dahi & pickle." },
+          { name: "Paneer Paratha (2 Pcs) with Curd", price: 165, type: "veg", desc: "Grated spiced cottage cheese stuffed parathas with cool yogurt." },
+          { name: "Masala Omelette & Butter Toast", price: 110, type: "nonveg", desc: "Fluffy 3-egg Indian spiced omelette with two toasted bread slices." },
+          { name: "Cheese Mushroom Omelette", price: 135, type: "nonveg", desc: "Sautéed mushrooms and melted cheddar folded into a golden omelette." }
+        ]
+      },
+      {
+        id: "j3",
+        title: "Junction 3: Sandwiches, Burgers & Wraps",
+        badge: "Poolside Handhelds",
+        color: "#0284C7",
+        items: [
+          { name: "Bombay Masala Grilled Sandwich", price: 120, type: "veg", desc: "Spiced potato mash, green mint chutney, tomatoes, onions & sev." },
+          { name: "Corn & Spinach Cheese Grill", price: 140, type: "veg", desc: "Creamy sweet corn and baby spinach toasted with mozzarella." },
+          { name: "Paneer Tikka Grilled Sandwich", price: 160, type: "veg", desc: "Char-grilled tandoori paneer cubes, peppers, and mint mayo." },
+          { name: "Crispy Veg Burger", price: 130, type: "veg", desc: "Golden herb-potato patty, lettuce, tomato, and house burger sauce." },
+          { name: "Grilled Chicken Club Sandwich", price: 185, type: "nonveg", desc: "Triple-decker toasted sandwich layered with roasted chicken & fried egg." },
+          { name: "Chicken Tikka Kathi Roll", price: 175, type: "nonveg", desc: "Flaky lachha paratha wrapped around smoky chicken tikka & pickled onions." }
+        ]
+      },
+      {
+        id: "j4",
+        title: "Junction 4: Evening Chaats & Weekend Specials",
+        badge: "Weekend Specials",
+        color: "#E11D48",
+        items: [
+          { name: "Chole Bhature", price: 160, type: "veg", weekend: true, desc: "Weekend Special: Two fluffy golden bhature with slow-cooked Amritsari chole." },
+          { name: "Pani Puri (8 Pcs)", price: 75, type: "veg", weekend: true, desc: "Weekend Special: Crisp puris with spiced potato-chickpea filling & tangy mint water." },
+          { name: "Masala Poori", price: 85, type: "veg", weekend: true, desc: "Weekend Special: Bengaluru-style crushed puris topped with hot spiced peas gravy." },
+          { name: "Samosa Chaat", price: 95, type: "veg", desc: "Crushed Punjabi samosas topped with chana, sweet tamarind, green chutney & curd." },
+          { name: "Dahi Papdi Chaat", price: 95, type: "veg", desc: "Crunchy flour crisps, boiled potatoes, whipped yogurt, and chaat masala." },
+          { name: "Pav Bhaji", price: 140, type: "veg", desc: "Buttery mashed vegetable bhaji served with two roasted pavs & chopped onions." }
+        ]
+      },
+      {
+        id: "j5",
+        title: "Junction 5: Quick Bites, Fries & Maggi",
+        badge: "Kids' Favorites",
+        color: "#D97706",
+        items: [
+          { name: "Classic Salted French Fries", price: 95, type: "veg", desc: "Crispy golden potato fries sprinkled with sea salt." },
+          { name: "Peri-Peri Cheese Fries", price: 130, type: "veg", desc: "Crunchy fries dusted in tangy peri-peri spice and drizzled with warm cheese." },
+          { name: "Vegetable Masala Maggi", price: 85, type: "veg", desc: "Everyone's comfort noodles cooked with diced carrots, peas, and capsicum." },
+          { name: "Cheese Corn Maggi", price: 105, type: "veg", desc: "Loaded with sweet corn kernels and melted cheese." },
+          { name: "Crispy Corn Salt & Pepper", price: 145, type: "veg", desc: "Wok-tossed crunchy sweet corn kernels with scallions and crushed black pepper." },
+          { name: "Chicken Nuggets (8 Pcs)", price: 160, type: "nonveg", desc: "Golden bite-sized chicken nuggets served with garlic mayo dip." }
+        ]
+      },
+      {
+        id: "j6",
+        title: "Junction 6: Momos & Indo-Chinese Starters",
+        badge: "Wok Hot",
+        color: "#0D9488",
+        items: [
+          { name: "Veg Steamed Momos (6 Pcs)", price: 130, type: "veg", desc: "Delicate steamed dumplings stuffed with finely chopped cabbage, carrot & ginger." },
+          { name: "Paneer Pan-Fried Momos (6 Pcs)", price: 155, type: "veg", desc: "Crispy pan-seared paneer dumplings tossed in spicy Schezwan glaze." },
+          { name: "Gobi Manchurian (Dry / Gravy)", price: 150, type: "veg", desc: "Crispy cauliflower florets tossed in soy-garlic-ginger Manchurian sauce." },
+          { name: "Chilli Paneer (Dry / Gravy)", price: 195, type: "veg", desc: "Wok-seared cottage cheese cubes with diced bell peppers, onions & green chillies." },
+          { name: "Chicken Steamed Momos (6 Pcs)", price: 150, type: "nonveg", desc: "Juicy minced chicken momos served with fiery red chilli-garlic dip." },
+          { name: "Chilli Chicken (Dry / Gravy)", price: 225, type: "nonveg", desc: "Classic Indo-Chinese boneless chicken tossed with spring onions & soy." }
+        ]
+      },
+      {
+        id: "j7",
+        title: "Junction 7: Tandoor & Clay-Oven Grills",
+        badge: "Smoky Charcoal",
+        color: "#B91C1C",
+        items: [
+          { name: "Paneer Tikka", price: 220, type: "veg", desc: "Cottage cheese cubes marinated in hung curd & Kashmiri chilli, roasted in tandoor." },
+          { name: "Hara Bhara Kebab (6 Pcs)", price: 180, type: "veg", desc: "Pan-seared spinach, green pea, and potato patties topped with cashew." },
+          { name: "Tandoori Soya Chaap", price: 200, type: "veg", desc: "Protein-rich soya chaap marinated in creamy tandoori spices & char-grilled." },
+          { name: "Chicken Tikka", price: 260, type: "nonveg", desc: "Boneless chicken thighs marinated overnight in spiced yogurt & roasted." },
+          { name: "Chicken Malai Kebab", price: 275, type: "nonveg", desc: "Melt-in-the-mouth chicken morsels marinated with cream, cheese & cardamom." },
+          { name: "Tandoori Chicken (Half / Full)", price: 290, type: "nonveg", desc: "Classic bone-in chicken marinated in traditional tandoori masala." }
+        ]
+      },
+      {
+        id: "j8",
+        title: "Junction 8: Swad Ghar Ka Main Course",
+        badge: "Homestyle Gravies",
+        color: "#047857",
+        items: [
+          { name: "Dal Tadka", price: 165, type: "veg", desc: "Yellow toor & moong lentils finished with a sizzling ghee, cumin & garlic tadka." },
+          { name: "Dal Makhani", price: 195, type: "veg", desc: "Slow-simmered black urad lentils enriched with butter and fresh cream." },
+          { name: "Paneer Butter Masala", price: 240, type: "veg", desc: "Soft paneer cubes in a velvety, mildly sweet tomato-cashew gravy." },
+          { name: "Kadai Paneer", price: 235, type: "veg", desc: "Cottage cheese and bell peppers tossed in freshly pounded coriander-pepper masala." },
+          { name: "Home-Style Chicken Curry", price: 265, type: "nonveg", desc: "Swad Ghar Ka signature homestyle onion-tomato gravy with tender chicken." },
+          { name: "Butter Chicken", price: 285, type: "nonveg", desc: "Char-grilled chicken tikka simmered in rich makhani gravy." }
+        ]
+      },
+      {
+        id: "j9",
+        title: "Junction 9: Noodles, Fried Rice & Biryani",
+        badge: "Hearty Bowls",
+        color: "#7C3AED",
+        items: [
+          { name: "Veg Hakka Noodles", price: 155, type: "veg", desc: "Wok-tossed noodles with julienned vegetables and light soy seasoning." },
+          { name: "Veg Schezwan Fried Rice", price: 165, type: "veg", desc: "Aromatic long-grain rice tossed in house-made spicy Schezwan sauce." },
+          { name: "Subz Dum Biryani with Raita", price: 210, type: "veg", desc: "Fragrant basmati rice layered with spiced seasonal vegetables, saffron & mint." },
+          { name: "Egg Fried Rice", price: 175, type: "nonveg", desc: "Wok-tossed basmati rice with scrambled eggs, spring onions & white pepper." },
+          { name: "Chicken Hakka Noodles", price: 190, type: "nonveg", desc: "Street-style wok noodles loaded with shredded chicken and crisp veggies." },
+          { name: "Hyderabadi Chicken Dum Biryani", price: 255, type: "nonveg", desc: "Aromatic dum-cooked basmati rice & spiced chicken served with raita." }
+        ]
+      },
+      {
+        id: "j10",
+        title: "Junction 10: Fresh Breads & Sweet Endings",
+        badge: "Rotis & Desserts",
+        color: "#BE185D",
+        items: [
+          { name: "Tandoori Roti (Plain / Butter)", price: 35, type: "veg", desc: "Whole-wheat flatbread baked crisp on the clay tandoor wall." },
+          { name: "Butter Naan / Garlic Naan", price: 55, type: "veg", desc: "Soft leavened flatbread brushed with melted butter or roasted garlic." },
+          { name: "Lachha Paratha", price: 60, type: "veg", desc: "Multi-layered flaky whole-wheat paratha." },
+          { name: "Warm Gulab Jamun (2 Pcs)", price: 75, type: "veg", desc: "Soft khoya dumplings soaked in warm cardamom-rose sugar syrup." }
+        ]
+      }
+    ];
+
+    // 4-Scene Illustrated Photo Tour Data
+    const TOUR_SCENES = [
+      {
+        title: "Scene 01: The Cobalt Neon Kitchen Pass",
+        caption: "Our main service window at Club Pristine crowned by the electric-blue MUNCHERRY neon sign and warm pendant lights.",
+        svg: `<svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="640" height="340" fill="#1E1B18"/>
+          <rect x="30" y="24" width="580" height="292" rx="14" fill="#29201B" stroke="#F59E0B" stroke-width="3"/>
+          <rect x="175" y="42" width="290" height="54" rx="12" fill="#0F172A" stroke="#38BDF8" stroke-width="3.5"/>
+          <text x="320" y="77" text-anchor="middle" fill="#60A5FA" font-family="Plus Jakarta Sans, sans-serif" font-size="28" font-weight="800" letter-spacing="4">MUNCHERRY</text>
+          <rect x="85" y="116" width="470" height="115" rx="10" fill="#FEF3C7" stroke="#1C1917" stroke-width="3"/>
+          <polygon points="180,116 158,144 202,144" fill="#EA580C"/>
+          <polygon points="320,116 298,144 342,144" fill="#F59E0B"/>
+          <polygon points="460,116 438,144 482,144" fill="#EA580C"/>
+          <circle cx="235" cy="195" r="24" fill="#FACC15" stroke="#1C1917" stroke-width="3"/>
+          <circle cx="320" cy="195" r="24" fill="#FB923C" stroke="#1C1917" stroke-width="3"/>
+          <circle cx="405" cy="195" r="24" fill="#34D399" stroke="#1C1917" stroke-width="3"/>
+          <rect x="75" y="231" width="490" height="68" rx="8" fill="#EA580C" stroke="#1C1917" stroke-width="3"/>
+          <text x="320" y="272" text-anchor="middle" fill="#FFFBEB" font-family="Fraunces, serif" font-size="22" font-weight="800">A UNIT BY SWAD GHAR KA</text>
+        </svg>`
+      },
+      {
+        title: "Scene 02: The 'But First, Coffee!' Yellow Wall",
+        caption: "Our bright butter-yellow feature wall where residents grab morning filter coffee, bun maska, and iced cold coffees.",
+        svg: `<svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="640" height="340" fill="#FACC15"/>
+          <rect x="28" y="24" width="584" height="292" rx="16" fill="#FDE047" stroke="#1C1917" stroke-width="4"/>
+          <text x="210" y="128" text-anchor="middle" fill="#1C1917" font-family="Caveat, cursive" font-size="52" font-weight="700">But First,</text>
+          <text x="210" y="186" text-anchor="middle" fill="#EA580C" font-family="Fraunces, serif" font-size="52" font-weight="900">COFFEE!</text>
+          <rect x="130" y="212" width="160" height="36" rx="18" fill="#1C1917"/>
+          <text x="210" y="235" text-anchor="middle" fill="#FDE047" font-family="Plus Jakarta Sans, sans-serif" font-size="14" font-weight="800">FRESH FILTER &amp; ESPRESSO</text>
+          <rect x="395" y="110" width="130" height="125" rx="22" fill="#FFFBEB" stroke="#1C1917" stroke-width="5"/>
+          <path d="M525 135 H552 A22 22 0 0 1 552 195 H525" stroke="#1C1917" stroke-width="7" fill="none"/>
+          <ellipse cx="460" cy="115" rx="54" ry="12" fill="#78350F"/>
+          <path d="M430 85 Q420 65 436 50" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
+          <path d="M465 85 Q455 65 471 50" stroke="#EA580C" stroke-width="5" stroke-linecap="round"/>
+          <rect x="365" y="235" width="190" height="18" rx="9" fill="#EA580C" stroke="#1C1917" stroke-width="3"/>
+        </svg>`
+      },
+      {
+        title: "Scene 03: Poolside Deck & Bellandur Greenery",
+        caption: "Lush green turf, red-and-amber patio umbrellas, and open-air seating right alongside the Club Pristine swimming pool.",
+        svg: `<svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="640" height="340" fill="#38BDF8"/>
+          <circle cx="540" cy="64" r="34" fill="#FEF08A"/>
+          <path d="M0 155 Q120 95 250 145 Q420 85 640 140 L640 215 L0 215 Z" fill="#15803D"/>
+          <rect x="0" y="200" width="640" height="45" fill="#22C55E"/>
+          <rect x="0" y="245" width="640" height="25" fill="#FDE68A"/>
+          <rect x="0" y="270" width="640" height="70" fill="#0284C7"/>
+          <line x1="185" y1="115" x2="185" y2="245" stroke="#1C1917" stroke-width="6"/>
+          <path d="M90 125 Q185 52 280 125 Z" fill="#E11D48" stroke="#1C1917" stroke-width="4"/>
+          <ellipse cx="185" cy="215" rx="56" ry="14" fill="#FFFBEB" stroke="#1C1917" stroke-width="3.5"/>
+          <line x1="445" y1="125" x2="445" y2="245" stroke="#1C1917" stroke-width="6"/>
+          <path d="M355 135 Q445 65 535 135 Z" fill="#F59E0B" stroke="#1C1917" stroke-width="4"/>
+          <ellipse cx="445" cy="215" rx="56" ry="14" fill="#FFFBEB" stroke="#1C1917" stroke-width="3.5"/>
+          <path d="M60 302 Q120 292 180 302 T300 302" stroke="#BAE6FD" stroke-width="4" stroke-linecap="round" fill="none"/>
+          <path d="M360 315 Q420 305 480 315 T600 315" stroke="#BAE6FD" stroke-width="4" stroke-linecap="round" fill="none"/>
+        </svg>`
+      },
+      {
+        title: "Scene 04: Nighttime Pool Deck Glow",
+        caption: "As evening sets in over Embassy Pristine, warm festoon lights and turquoise pool reflections frame dinner & chaat hours.",
+        svg: `<svg viewBox="0 0 640 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="640" height="340" fill="#0F172A"/>
+          <circle cx="110" cy="58" r="22" fill="#FEF9C3" opacity="0.85"/>
+          <path d="M0 40 Q320 110 640 40" stroke="#FBBF24" stroke-width="3" fill="none"/>
+          <circle cx="120" cy="66" r="8" fill="#FDE047"/>
+          <circle cx="220" cy="82" r="8" fill="#FB923C"/>
+          <circle cx="320" cy="88" r="8" fill="#FDE047"/>
+          <circle cx="420" cy="82" r="8" fill="#FB923C"/>
+          <circle cx="520" cy="66" r="8" fill="#FDE047"/>
+          <rect x="145" y="115" width="350" height="125" rx="14" fill="#1E293B" stroke="#38BDF8" stroke-width="3"/>
+          <text x="320" y="168" text-anchor="middle" fill="#60A5FA" font-family="Plus Jakarta Sans, sans-serif" font-size="30" font-weight="800" letter-spacing="4">MUNCHERRY</text>
+          <text x="320" y="205" text-anchor="middle" fill="#FDE68A" font-family="Plus Jakarta Sans, sans-serif" font-size="15" font-weight="700">OPEN TILL 9:00 PM • LAST ORDER 8:45 PM</text>
+          <rect x="0" y="240" width="640" height="24" fill="#334155"/>
+          <rect x="0" y="264" width="640" height="76" fill="#0369A1"/>
+          <ellipse cx="320" cy="298" rx="165" ry="14" fill="#38BDF8" opacity="0.45"/>
+        </svg>`
+      }
+    ];
+
+    // State
+    let activeDietFilter = "all";
+    let activeJunction = "all";
+    let tray = {}; // { itemName: { name, price, qty, type } }
+
+    // Initialize Page
+    document.addEventListener("DOMContentLoaded", () => {
+      renderJunctionTabs();
+      renderMenu();
+      selectScene(0);
+    });
+
+    // Mobile Menu Toggle
+    document.getElementById("mobileMenuBtn").addEventListener("click", () => {
+      document.getElementById("mobileDrawer").classList.toggle("open");
+    });
+    function closeMobileMenu() {
+      document.getElementById("mobileDrawer").classList.remove("open");
+    }
+
+    // Walkthrough Mode Switcher
+    function switchTourMode(mode) {
+      const photoPane = document.getElementById("photoTourPane");
+      const videoPane = document.getElementById("videoTourPane");
+      const tabPhoto = document.getElementById("tabPhotoTour");
+      const tabVideo = document.getElementById("tabVideoTour");
+
+      if (mode === "photo") {
+        photoPane.classList.remove("hidden");
+        videoPane.classList.add("hidden");
+        tabPhoto.classList.add("active");
+        tabVideo.classList.remove("active");
+      } else {
+        photoPane.classList.add("hidden");
+        videoPane.classList.remove("hidden");
+        tabPhoto.classList.remove("active");
+        tabVideo.classList.add("active");
+      }
+    }
+
+    function selectScene(index) {
+      const scene = TOUR_SCENES[index];
+      const canvas = document.getElementById("sceneCanvas");
+      canvas.innerHTML = `
+        ${scene.svg}
+        <div class="scene-caption">
+          <strong>${scene.title}</strong>
+          <p>${scene.caption}</p>
+        </div>
+      `;
+      document.querySelectorAll(".scene-btn").forEach((btn, idx) => {
+        btn.classList.toggle("active", idx === index);
+      });
+    }
+
+    function loadYouTubeEmbed() {
+      const facade = document.getElementById("ytFacade");
+      const frameWrap = document.getElementById("ytFrameWrap");
+      facade.classList.add("hidden");
+      frameWrap.classList.remove("hidden");
+      frameWrap.innerHTML = `
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/5_YCYsFcgDs?rel=0"
+          title="Muncherry Embassy Pristine Walkthrough"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allowfullscreen>
+        </iframe>
+      `;
+    }
+
+    // Menu Rendering & Filtering
+    function renderJunctionTabs() {
+      const tabsWrap = document.getElementById("junctionTabs");
+      let html = `<button type="button" class="j-tab active" data-j="all" onclick="setJunction('all', this)">All 10 Junctions</button>`;
+      MENU_DATA.forEach((j, idx) => {
+        const shortLabel = j.title.replace(/^Junction \d+:\s*/, "");
+        html += `<button type="button" class="j-tab" data-j="${j.id}" onclick="setJunction('${j.id}', this)">${idx + 1}. ${shortLabel}</button>`;
+      });
+      tabsWrap.innerHTML = html;
+    }
+
+    function setJunction(junctionId, btnEl) {
+      activeJunction = junctionId;
+      document.querySelectorAll(".j-tab").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderMenu();
+    }
+
+    function setDietFilter(filter, btnEl) {
+      activeDietFilter = filter;
+      document.querySelectorAll(".filter-chip").forEach(b => b.classList.remove("active"));
+      if (btnEl) btnEl.classList.add("active");
+      renderMenu();
+    }
+
+    function renderMenu() {
+      const query = document.getElementById("menuSearch").value.trim().toLowerCase();
+      const container = document.getElementById("menuContainer");
+      let html = "";
+      let totalVisibleItems = 0;
+
+      MENU_DATA.forEach(junction => {
+        if (activeJunction !== "all" && junction.id !== activeJunction) return;
+
+        const filteredItems = junction.items.filter(item => {
+          if (activeDietFilter === "veg" && item.type !== "veg") return false;
+          if (activeDietFilter === "nonveg" && item.type !== "nonveg") return false;
+          if (activeDietFilter === "weekend" && !item.weekend) return false;
+          if (query) {
+            const hay = `${item.name} ${item.desc} ${junction.title}`.toLowerCase();
+            if (!hay.includes(query)) return false;
+          }
+          return true;
+        });
+
+        if (filteredItems.length === 0) return;
+        totalVisibleItems += filteredItems.length;
+
+        html += `
+          <div class="junction-block">
+            <div class="junction-banner" style="border-left-color: ${junction.color};">
+              <div>
+                <h3>${junction.title}</h3>
+                <span>${filteredItems.length} item${filteredItems.length > 1 ? "s" : ""} available</span>
+              </div>
+              <span class="j-badge" style="background:${junction.color};">${junction.badge}</span>
+            </div>
+            <div class="dishes-grid">
+              ${filteredItems.map(item => renderDishCard(item)).join("")}
+            </div>
+          </div>
+        `;
+      });
+
+      if (totalVisibleItems === 0) {
+        html = `
+          <div class="no-results-box">
+            <h3>No matching dishes found</h3>
+            <p>Try clearing your search or switching back to "All 59 Dishes".</p>
+          </div>
+        `;
+      }
+
+      container.innerHTML = html;
+    }
+
+    function renderDishCard(item) {
+      const qty = tray[item.name] ? tray[item.name].qty : 0;
+      const safeName = item.name.replace(/'/g, "\\'");
+      const dietBadge = item.type === "veg"
+        ? `<span class="diet-pill veg">● PURE VEG</span>`
+        : `<span class="diet-pill nonveg">▲ EGG / NON-VEG</span>`;
+      const wkndBadge = item.weekend
+        ? `<span class="diet-pill wknd">★ WEEKEND</span>`
+        : "";
+
+      const actionHtml = qty === 0
+        ? `<button type="button" class="add-dish-btn" onclick="updateQty('${safeName}', ${item.price}, '${item.type}', 1)">+ Add</button>`
+        : `<div class="qty-stepper">
+            <button type="button" onclick="updateQty('${safeName}', ${item.price}, '${item.type}', -1)" aria-label="Decrease">−</button>
+            <span>${qty}</span>
+            <button type="button" onclick="updateQty('${safeName}', ${item.price}, '${item.type}', 1)" aria-label="Increase">+</button>
+          </div>`;
+
+      return `
+        <article class="dish-card">
+          <div class="dish-badges">${dietBadge}${wkndBadge}</div>
+          <h4>${item.name}</h4>
+          <p>${item.desc}</p>
+          <div class="dish-footer">
+            <span class="dish-price">₹${item.price}</span>
+            ${actionHtml}
+          </div>
+        </article>
+      `;
+    }
+
+    // Tray & Sync Logic
+    function quickAddByName(targetName) {
+      for (const j of MENU_DATA) {
+        const found = j.items.find(i => i.name.toLowerCase() === targetName.toLowerCase());
+        if (found) {
+          updateQty(found.name, found.price, found.type, 1);
+          openTrayDrawer();
+          return;
+        }
+      }
+    }
+
+    function updateQty(name, price, type, delta) {
+      if (!tray[name]) {
+        tray[name] = { name, price, type, qty: 0 };
+      }
+      tray[name].qty += delta;
+      if (tray[name].qty <= 0) {
+        delete tray[name];
+      }
+      syncTrayUI();
+      renderMenu();
+    }
+
+    function syncTrayUI() {
+      const entries = Object.values(tray);
+      const totalCount = entries.reduce((sum, i) => sum + i.qty, 0);
+      const totalPrice = entries.reduce((sum, i) => sum + i.qty * i.price, 0);
+
+      document.getElementById("headerTrayCount").textContent = totalCount;
+      document.getElementById("drawerTotalAmount").textContent = `₹${totalPrice}`;
+
+      const floatBar = document.getElementById("floatingTrayBar");
+      if (totalCount > 0) {
+        floatBar.classList.remove("hidden");
+        document.getElementById("floatCountText").textContent = `${totalCount} item${totalCount > 1 ? "s" : ""} in tray`;
+        document.getElementById("floatTotalText").textContent = `₹${totalPrice}`;
+      } else {
+        floatBar.classList.add("hidden");
+      }
+
+      const drawerList = document.getElementById("drawerItemsList");
+      const formSummary = document.getElementById("formTraySummary");
+      const notesField = document.getElementById("orderNotes");
+
+      if (entries.length === 0) {
+        drawerList.innerHTML = `<p class="empty-tray-msg">Your tray is empty. Add items from any of the 10 menu junctions!</p>`;
+        formSummary.textContent = "No dishes selected yet — add items from the menu or describe your request below.";
+      } else {
+        drawerList.innerHTML = entries.map(item => {
+          const safeName = item.name.replace(/'/g, "\\'");
+          return `
+            <div class="tray-row">
+              <div>
+                <strong>${item.name}</strong>
+                <span>₹${item.price} × ${item.qty} = ₹${item.price * item.qty}</span>
+              </div>
+              <div class="qty-stepper small">
+                <button type="button" onclick="updateQty('${safeName}', ${item.price}, '${item.type}', -1)">−</button>
+                <span>${item.qty}</span>
+                <button type="button" onclick="updateQty('${safeName}', ${item.price}, '${item.type}', 1)">+</button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        const summaryLines = entries.map(i => `${i.qty}x ${i.name} (₹${i.qty * i.price})`);
+        formSummary.textContent = `${summaryLines.join(", ")} — Total: ₹${totalPrice}`;
+        notesField.value = `Order Items:\n${summaryLines.join("\n")}\nEstimated Total: ₹${totalPrice}`;
+      }
+    }
+
+    function openTrayDrawer() {
+      document.getElementById("trayDrawer").classList.add("open");
+      document.getElementById("trayDrawer").setAttribute("aria-hidden", "false");
+      document.getElementById("trayBackdrop").classList.remove("hidden");
+    }
+
+    function closeTrayDrawer() {
+      document.getElementById("trayDrawer").classList.remove("open");
+      document.getElementById("trayDrawer").setAttribute("aria-hidden", "true");
+      document.getElementById("trayBackdrop").classList.add("hidden");
+    }
+
+    document.getElementById("openTrayBtn").addEventListener("click", openTrayDrawer);
+
+    function proceedToCheckout() {
+      closeTrayDrawer();
+      document.getElementById("order-section").scrollIntoView({ behavior: "smooth" });
+    }
+
+    // Order Confirmation Slip
+    function handleOrderSubmit(e) {
+      e.preventDefault();
+      const name = document.getElementById("resName").value.trim();
+      const phone = document.getElementById("resPhone").value.trim();
+      const tower = document.getElementById("resTower").value;
+      const flat = document.getElementById("resFlat").value.trim();
+      const mode = document.getElementById("orderType").value;
+      const time = document.getElementById("preferredTime").value.trim() || "ASAP (20–30 mins)";
+      const notes = document.getElementById("orderNotes").value.trim() || "Standard preparation";
+
+      const refNum = "MCH-2026-" + Math.floor(1000 + Math.random() * 9000);
+      document.getElementById("receiptRefId").textContent = `Reference ID: ${refNum}`;
+      document.getElementById("receiptDetails").innerHTML = `
+        <div class="r-line"><span>Resident:</span><strong>${name} (${phone})</strong></div>
+        <div class="r-line"><span>Location:</span><strong>${tower}, ${flat}</strong></div>
+        <div class="r-line"><span>Service Mode:</span><strong>${mode}</strong></div>
+        <div class="r-line"><span>Timing:</span><strong>${time}</strong></div>
+        <div class="r-notes"><strong>Kitchen Ticket:</strong><pre>${notes}</pre></div>
+      `;
+      document.getElementById("receiptModal").classList.remove("hidden");
+    }
+
+    function closeReceiptModal() {
+      document.getElementById("receiptModal").classList.add("hidden");
+    }
+  </script>
+</body>
+</html>
